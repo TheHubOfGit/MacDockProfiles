@@ -1,3 +1,5 @@
+<img src="Resources/logo.png" width="96" height="96" alt="Dock Profiles logo" />
+
 # Dock Profiles
 
 A small macOS menu bar app that saves and switches Dock layouts. Plain Swift and
