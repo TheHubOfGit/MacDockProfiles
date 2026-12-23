@@ -6,6 +6,10 @@ A small macOS menu bar app that saves and switches Dock layouts. Plain Swift and
 AppKit, no dependencies. It does no background work: it reads the Dock only when
 you open the menu.
 
+[![Switching Dock profiles: the Dock moves to the left, then hides, and the windows follow](docs/demo.gif)](docs/demo.mp4)
+
+[Watch the full demo (36 seconds)](docs/demo.mp4)
+
 ## Using it
 
 Click the Dock icon in the menu bar, or open the app again from Spotlight to get
